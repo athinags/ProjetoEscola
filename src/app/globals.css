@@ -1,0 +1,16 @@
+@import "tailwindcss";
+@theme { --color-noite:#12122b; --color-cartao:#252449; --color-lilas:#efeefd; --color-campo:#cdcbe3; --color-destaque:#d9d9ff; }
+body { background:linear-gradient(#111126,#1d1942,#0f1022) fixed; color:var(--color-lilas); min-height:100vh; font-family:Inter,system-ui,sans-serif; }
+:focus-visible { outline:3px solid #7fc8e8; outline-offset:2px; }
+.planeta { background:linear-gradient(135deg,#8ad4ea,#4f91c4 25%,#38397a 60%,#251b45); border-radius:9999px; }
+@layer base { button:not(:disabled) { cursor:pointer; } }
+.botao { transition: background-color .15s, color .15s; }
+.botao:hover:not(:disabled) { background-color:#38397a; color:#efeefd; box-shadow:0 0 0 2px #d9d9ff; }
+.link:hover { color:#38397a; }
+.item-menu:hover { background:rgb(127 125 210 / .28); }
+.item-menu:hover .bolha { border-color:#d9d9ff; }
+[data-tema="claro"] body { background:#e9e8f7; color:#12122b; }
+[data-tema="claro"] .bg-lilas { background:#fff; }
+[data-tema="claro"] .text-destaque, [data-tema="claro"] .text-rose-300 { color:#38397a; }
+[data-tema="claro"] :is(.bg-cartao, .bg-noite) { color:#efeefd; }
+[data-tema="claro"] :is(nav, .item-menu) { border-color:rgb(18 18 43 / .15); }
