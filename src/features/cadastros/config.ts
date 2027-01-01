@@ -11,7 +11,7 @@ export const ENTIDADES = {
     { nome: "cpf", rotulo: "CPF", tipo: "cpf" }, { nome: "nascimento", rotulo: "Data de nascimento", tipo: "data" },
     { nome: "telefone", rotulo: "Telefone" }, { nome: "email", rotulo: "E-mail" },
     { nome: "responsavel_nome", rotulo: "Responsável (se menor)" }, { nome: "responsavel_telefone", rotulo: "Telefone do responsável" },
-    { nome: "observacoes", rotulo: "Observações", tipo: "area" }] },
+    { nome: "rg", rotulo: "RG" }, { nome: "cep", rotulo: "CEP" }, { nome: "endereco", rotulo: "Endereço" }, { nome: "bairro", rotulo: "Bairro" }, { nome: "cidade", rotulo: "Cidade" }, { nome: "uf", rotulo: "Estado" }, { nome: "escola", rotulo: "Escola" }, { nome: "nome_mae", rotulo: "Nome da mãe" }, { nome: "nome_pai", rotulo: "Nome do pai" }, { nome: "responsavel_cpf", rotulo: "CPF do responsável", tipo: "cpf" }, { nome: "aceita_whatsapp", rotulo: "Aceita WhatsApp", tipo: "sim" }, { nome: "observacoes", rotulo: "Observações", tipo: "area" }] },
   salas: { titulo: "sala", editar: 4, campos: [nome,
     { nome: "capacidade", rotulo: "Capacidade (pessoas)", tipo: "numero", obrigatorio: true },
     { nome: "computadores", rotulo: "Computadores", tipo: "numero" },
